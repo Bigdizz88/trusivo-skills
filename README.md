@@ -20,7 +20,7 @@ Read a skill's files before you install it. These skills only write drafts: noth
 
 ## Want this done for you every day?
 
-Trusivo answers your calls, drafts the replies, writes the quotes and invoices, and makes your posts, and nothing goes out without your tap. See it at [trusivo.com.au](https://trusivo.com.au).
+Trusivo answers your calls, drafts the replies, writes the quotes and invoices, and makes your posts, and nothing goes out without your tap. See it at [trusivo.com.au](https://trusivo.com.au), or [start a free trial](https://app.trusivo.com.au/m/o/trusivo-start?s=github).
 
 ## Licence
 
